@@ -1,3 +1,11 @@
+#pragma once
+
 #include <string>
 
-std::string pretty_print();
+using namespace std;
+
+double harmonic(int n);
+
+bool Palindrome(const string& text);
+
+void Triangle(int n);
